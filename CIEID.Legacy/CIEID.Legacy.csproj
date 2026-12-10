@@ -36,7 +36,7 @@
   <ItemGroup>
     <ProjectReference Include="..\CIEID.Core\CIEID.Core.csproj" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
-    <PackageReference Include="System.Management" Version="10.0.0" />
+    <PackageReference Include="System.Management" Version="11.0.1" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="images\**\*" />
